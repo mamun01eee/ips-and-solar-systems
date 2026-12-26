@@ -10,7 +10,7 @@ By [Abdullah Al Mamun](https://github.com/mamun01eee), Meherpur, Bangladesh. Liv
 
 Backup power systems end to end: solar panel and battery on the input side, charge controller and inverter in the middle, protected household loads on the output. Covers IPS and solar power systems, hybrid solar IPS, solar street light, and substation battery and DC control supply.
 
-## FIG. 17: IPS & Solar Power Systems
+## IPS & Solar Power Systems
 
 ![IPS & Solar Power Systems diagram](diagrams/fig-17-ips-and-solar-power-systems.svg)
 
@@ -19,7 +19,7 @@ Backup-power work covering the full chain: solar panel and battery on the input 
 ### Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Solar Panel | DC IN | PV array feeds DC into the controller through protected, fused leads. |
 | Controller / Inverter | MPPT CHARGE + CONVERT | MPPT charge controller charges the battery; the inverter converts DC to 230 V AC for the loads. |
 | Battery | BRANCH, FUSED | Battery bank on a fused branch: charging and discharging are separate steps, never at the same moment. |
@@ -34,7 +34,7 @@ Backup-power work covering the full chain: solar panel and battery on the input 
 
 **Tags:** Solar, IPS / Inverter, Battery, Load wiring
 
-## FIG. 19: Hybrid Solar IPS System
+## Hybrid Solar IPS System
 
 ![Hybrid Solar IPS System diagram](diagrams/fig-19-hybrid-solar-ips-system.svg)
 
@@ -43,7 +43,7 @@ Solar charges by day, battery carries the night, grid tops up when needed. Each 
 ### Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Solar Panel | PV PORT · DC BREAKER + SPD | Array through DC protection to the PV port; frame earthed. |
 | Hybrid Inverter | FOUR PORTS | PV, battery, AC output and grid ports kept separate and labelled. |
 | Battery Bank | BIDIRECTIONAL · FUSED | Charges by day, discharges at night, stops at low-voltage disconnect to protect battery life. |
@@ -57,7 +57,7 @@ Solar charges by day, battery carries the night, grid tops up when needed. Each 
 - **Low battery:** discharge stops at LVD; grid charging takes over so backup is ready.
 - **Protection:** DC breaker and SPD on PV, fused battery leads, earthing bonded.
 
-## FIG. 22: Solar Street Light System
+## Solar Street Light System
 
 ![Solar Street Light System diagram](diagrams/fig-22-solar-street-light-system.svg)
 
@@ -66,7 +66,7 @@ A complete off-grid light: PV panel charges a battery through a controller by da
 ### Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | PV Panel | GENERATION | Panel sized for nightly load plus cloudy-day autonomy, tilted and facing the sun path. |
 | Charge Controller | CONTROL | MPPT controller charges efficiently and switches the lamp on at dusk, off at dawn. |
 | Battery | STORAGE | Battery stores daytime energy; depth of discharge limited to protect life. |
@@ -81,7 +81,7 @@ A complete off-grid light: PV panel charges a battery through a controller by da
 
 **Tags:** Solar, Street lighting, Off-grid
 
-## FIG. 09: Substation Battery & DC Control Supply
+## Substation Battery & DC Control Supply
 
 ![Substation Battery & DC Control Supply diagram](diagrams/fig-09-substation-battery-and-dc-control-supply.svg)
 
@@ -90,7 +90,7 @@ Breakers and relays need power even when AC fails: battery bank and charger feed
 ### Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | AC Supply | CHARGER INPUT | Station AC feeds the battery charger; loss of AC raises an alarm, DC carries on. |
 | Battery Charger | CHARGING | Charger keeps the bank on float charge and can boost after a discharge. |
 | Battery Bank | STORED ENERGY | Series battery bank stores energy for tripping and control during AC failure. |
