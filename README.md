@@ -107,7 +107,7 @@ Breakers and relays need power even when AC fails: battery bank and charger feed
 
 ## Related
 
-- All 30 electrical projects: https://github.com/mamun01eee/electrical-projects
+- All electrical projects: https://github.com/mamun01eee/electrical-projects
 - Live portfolio: https://mamun01eee.github.io/abdullah-al-mamun-portfolio/
 - GitHub profile: https://github.com/mamun01eee
 - LinkedIn: https://www.linkedin.com/in/abdullah-al-mamun-842561458
